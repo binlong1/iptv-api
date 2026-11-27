@@ -16,3 +16,37 @@ https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
 [WHITELIST]
 # 以下是订阅源的白名单，白名单内的订阅源获取的接口将不会参与测速，始终保留至结果最前。
 # This is the whitelist for subscription sources. Subscription sources in the whitelist will not participate in speed testing and will always be retained at the front of the results.
+
+
+https://pan.vma.cc/down.php/f83b92a24d61858666f13c5db938a292.txt
+
+# --- iptv-org 官方中国频道（较稳定）---
+https://iptv-org.github.io/iptv/countries/cn.m3u
+
+# --- suxuang/myIPTV（频道多，已带加速）---
+https://gh-proxy.org/raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
+
+# --- Guovin 官方数据库 ---
+https://raw.githubusercontent.com/Guovin/iptv-database/master/result.txt
+
+# --- AudiHub 咪咕/万象（已带加速）---
+https://gh-proxy.org/https://raw.githubusercontent.com/AudiHub/iptv/main/m3u/migu.m3u
+https://gh-proxy.org/https://raw.githubusercontent.com/AudiHub/WanXiang-Release/main/IPTV.m3u
+
+# --- DataShare-duo 每天更新（已带加速）---
+https://gh-proxy.org/https://raw.githubusercontent.com/DataShare-duo/IPTV-Source/refs/heads/main/movie_live.m3u
+
+# --- YanG-1989 聚合源 ---
+https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u
+
+# --- state151305/Collect-IPTV（每4小时自动更新并优选低延迟）---
+https://raw.githubusercontent.com/zilong7728/Collect-IPTV/refs/heads/main/best_sorted.m3u
+
+# --- jia070310/4K-IPTV-M3U（侧重4K与地区源，已带加速）---
+https://gh-proxy.org/https://github.com/jia070310/lemonTV/blob/main/iptv-fe.m3u
+
+# --- YueChan/Live（收集高清源，含IPTV.m3u）---
+https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u
+
+# --- Kimentanm/aptv 作者维护的测试源（已带加速）---
+https://gh.aptv.app/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
